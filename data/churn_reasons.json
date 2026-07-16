@@ -1,0 +1,279 @@
+{
+  "generated_at": "2026-07-15T14:08:31.140352+00:00",
+  "source_note": "Da 2 fogli Google interni (log contatti clienti, un tab per mese, Lug 2025 - Lug 2026) - righe con ELIMINATO=TRUE o ACCOUNT SOSPESO=TRUE non riattivato",
+  "total_rows_considered": 239,
+  "entries": [
+    {
+      "category": "Non specificato",
+      "date_ts": 1751587200
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1751587200
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1752710400
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1754352000
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1755043200
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1755043200
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1756944000
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1757548800
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1758067200
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1758672000
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1758672000
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1761523200
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1761523200
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1762214400
+    },
+    {
+      "category": "Non sta usando la piattaforma",
+      "date_ts": 1762214400
+    },
+    {
+      "category": "Motivo interno/operativo (es. attesa certificazione)",
+      "date_ts": 1762646400
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1762732800
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1762905600
+    },
+    {
+      "category": "Motivo interno/operativo (es. attesa certificazione)",
+      "date_ts": 1764028800
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1764115200
+    },
+    {
+      "category": "Costo troppo alto per l'utilizzo",
+      "date_ts": 1764547200
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1764806400
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1765756800
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1765843200
+    },
+    {
+      "category": "Motivo interno/operativo (es. attesa certificazione)",
+      "date_ts": 1765843200
+    },
+    {
+      "category": "Motivo interno/operativo (es. attesa certificazione)",
+      "date_ts": 1766016000
+    },
+    {
+      "category": "Non sta usando la piattaforma",
+      "date_ts": 1766966400
+    },
+    {
+      "category": "Difficoltà economiche",
+      "date_ts": 1767225600
+    },
+    {
+      "category": "Difficoltà economiche",
+      "date_ts": 1767744000
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1768003200
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1768348800
+    },
+    {
+      "category": "Gestito da consulente/collaboratore esterno",
+      "date_ts": 1768694400
+    },
+    {
+      "category": "Problemi con pagamento/carta",
+      "date_ts": 1768694400
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1768780800
+    },
+    {
+      "category": "Valutazione negativa dopo demo",
+      "date_ts": 1768953600
+    },
+    {
+      "category": "Difficoltà economiche",
+      "date_ts": 1769212800
+    },
+    {
+      "category": "Gestito da consulente/collaboratore esterno",
+      "date_ts": 1769904000
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1769904000
+    },
+    {
+      "category": "Difficoltà economiche",
+      "date_ts": 1770336000
+    },
+    {
+      "category": "Non sta usando la piattaforma",
+      "date_ts": 1771113600
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1771113600
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1773532800
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1773532800
+    },
+    {
+      "category": "Sta valutando/usando un prodotto alternativo",
+      "date_ts": 1773532800
+    },
+    {
+      "category": "Sta valutando/usando un prodotto alternativo",
+      "date_ts": 1776211200
+    },
+    {
+      "category": "Difficoltà economiche",
+      "date_ts": 1776211200
+    },
+    {
+      "category": "Sta valutando/usando un prodotto alternativo",
+      "date_ts": 1776211200
+    },
+    {
+      "category": "Difficoltà economiche",
+      "date_ts": 1776211200
+    },
+    {
+      "category": "Difficoltà economiche",
+      "date_ts": 1776470400
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1776988800
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1777680000
+    },
+    {
+      "category": "Problemi con pagamento/carta",
+      "date_ts": 1778630400
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1778716800
+    },
+    {
+      "category": "Problemi con pagamento/carta",
+      "date_ts": 1778803200
+    },
+    {
+      "category": "Irraggiungibile / non risponde",
+      "date_ts": 1778803200
+    },
+    {
+      "category": "Non sta usando la piattaforma",
+      "date_ts": 1778803200
+    },
+    {
+      "category": "Problemi con pagamento/carta",
+      "date_ts": 1779926400
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1780185600
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1780963200
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1781481600
+    },
+    {
+      "category": "Non sta usando la piattaforma",
+      "date_ts": 1781481600
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1781481600
+    },
+    {
+      "category": "Gestito da consulente/collaboratore esterno",
+      "date_ts": 1781481600
+    },
+    {
+      "category": "Non specificato",
+      "date_ts": 1781481600
+    },
+    {
+      "category": "Difficoltà economiche",
+      "date_ts": 1781481600
+    },
+    {
+      "category": "Difficoltà economiche",
+      "date_ts": 1781827200
+    },
+    {
+      "category": "Sta valutando/usando un prodotto alternativo",
+      "date_ts": 1782086400
+    },
+    {
+      "category": "Non sta usando la piattaforma",
+      "date_ts": 1784073600
+    }
+  ]
+}
