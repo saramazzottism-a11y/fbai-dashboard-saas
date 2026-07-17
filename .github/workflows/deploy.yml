@@ -2,7 +2,8 @@ name: Aggiorna dashboard
 
 on:
   schedule:
-    - cron: "59 22 * * *"
+    - cron: "53 22 * * *"
+    - cron: "53 23 * * *"
   workflow_dispatch: {}
 
 permissions:
